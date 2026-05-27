@@ -11,10 +11,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from giulia device
 $(call inherit-product, device/oneplus/giulia/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common matrixx stuff.
+$(call inherit-product, vendor/matrixx/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_giulia
+PRODUCT_NAME := matrixx_giulia
 PRODUCT_DEVICE := giulia
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
@@ -29,3 +29,15 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=CPH2691 \
     SystemDevice=OP5D3BL1 \
     SystemName=CPH2691
+
+# matrixx goodies
+MATRIXX_MAINTAINER := Ayush
+TARGET_INCLUDE_MATLOG := true
+TARGET_CUSTOM_UDFPS := true
+WITH_GMS := true
+TARGET_INCLUDE_PIXEL_LAUNCHER := true
+WITH_GMS_AICORE := true
+WITH_BCR := true
+WITH_GMS_COMMS_SUITE := true
+TARGET_OPTIMIZED_DEXOPT := true
+BYPASS_CHARGE_SUPPORTED := true
